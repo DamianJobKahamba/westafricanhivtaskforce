@@ -1,0 +1,351 @@
+record_id,period,setting,language,age,followups,tested_after_outreach
+1,Feb 2026,Clinic outreach,English,41,3,1
+2,Feb 2026,Clinic outreach,French,56,1,1
+3,Aug 2025,Clinic outreach,English,39,2,0
+4,Sep 2026,Faith setting,English,46,2,1
+5,Oct 2025,Faith setting,French,28,1,1
+6,Jul 2026,Faith setting,English,53,0,1
+7,May 2025,Door-to-door,Other West African language,33,0,1
+8,Aug 2025,Clinic outreach,English,40,2,1
+9,Jan 2025,Clinic outreach,English,20,2,1
+10,Mar 2026,Community event,English,36,0,0
+11,Jan 2025,Community event,English,39,4,1
+12,May 2025,Community event,French,34,2,1
+13,Oct 2026,Clinic outreach,French,53,0,1
+14,Apr 2025,Community event,English,23,0,1
+15,Oct 2025,Community event,French,38,2,1
+16,Jan 2026,Door-to-door,Other West African language,29,0,0
+17,Feb 2026,Door-to-door,Other West African language,50,0,0
+18,Feb 2026,Community event,English,43,2,0
+19,Aug 2026,Community event,English,20,2,0
+20,Dec 2026,Faith setting,French,18,3,1
+21,Dec 2025,Community event,English,27,2,1
+22,Dec 2026,Faith setting,English,49,2,1
+23,Jun 2025,Faith setting,French,42,2,1
+24,Jan 2026,Community event,English,42,1,0
+25,Sep 2025,Door-to-door,English,46,3,1
+26,Apr 2026,Faith setting,English,29,1,0
+27,Aug 2026,Door-to-door,Other West African language,36,2,1
+28,May 2025,Door-to-door,English,44,1,0
+29,Oct 2025,Community event,English,40,3,1
+30,Jul 2026,Clinic outreach,English,41,2,1
+31,Dec 2026,Faith setting,French,50,1,0
+32,Aug 2026,Faith setting,English,30,2,1
+33,Jun 2026,Community event,English,47,3,1
+34,Dec 2026,Clinic outreach,French,41,0,1
+35,Jan 2026,Faith setting,English,37,0,1
+36,Apr 2025,Community event,English,30,2,0
+37,Apr 2026,Community event,English,38,2,1
+38,Nov 2025,Clinic outreach,Other West African language,39,1,0
+39,Feb 2025,Community event,English,29,2,0
+40,Apr 2026,Faith setting,Other West African language,39,0,1
+41,Dec 2026,Door-to-door,English,47,2,0
+42,Feb 2026,Community event,English,35,4,1
+43,Jan 2025,Community event,French,41,2,1
+44,Mar 2025,Door-to-door,French,24,1,1
+45,Jun 2025,Community event,English,44,2,1
+46,Apr 2026,Faith setting,English,37,3,1
+47,Oct 2025,Door-to-door,English,37,1,0
+48,Jul 2026,Faith setting,English,25,3,0
+49,Jul 2026,Door-to-door,English,49,1,0
+50,Oct 2026,Clinic outreach,French,37,1,1
+51,Aug 2025,Faith setting,French,35,1,1
+52,Feb 2025,Door-to-door,Other West African language,27,0,0
+53,Aug 2026,Clinic outreach,Other West African language,24,3,1
+54,Jul 2025,Door-to-door,French,22,2,0
+55,Nov 2025,Community event,English,34,3,0
+56,Oct 2026,Community event,French,34,1,1
+57,Aug 2025,Clinic outreach,French,41,2,1
+58,May 2026,Community event,English,44,0,0
+59,Nov 2026,Faith setting,English,29,1,1
+60,Aug 2026,Faith setting,French,47,1,0
+61,Sep 2025,Door-to-door,Other West African language,49,1,0
+62,Aug 2025,Community event,Other West African language,47,1,0
+63,Oct 2026,Faith setting,Other West African language,38,0,1
+64,May 2025,Community event,English,18,3,1
+65,Mar 2025,Faith setting,English,40,2,1
+66,Jan 2026,Door-to-door,French,25,2,1
+67,Jan 2025,Community event,English,52,2,1
+68,Oct 2025,Faith setting,English,50,2,0
+69,Mar 2025,Faith setting,French,53,1,0
+70,Jul 2025,Door-to-door,English,40,3,0
+71,Jan 2025,Community event,French,25,0,1
+72,Jan 2026,Clinic outreach,English,44,1,0
+73,Jul 2025,Community event,English,28,0,0
+74,Feb 2025,Community event,English,29,0,0
+75,Oct 2026,Door-to-door,English,32,0,1
+76,Dec 2026,Clinic outreach,English,28,1,1
+77,Dec 2026,Clinic outreach,French,30,2,1
+78,Aug 2025,Door-to-door,English,43,1,0
+79,Mar 2026,Faith setting,French,51,1,0
+80,Jan 2025,Community event,Other West African language,40,2,0
+81,May 2025,Door-to-door,English,46,2,1
+82,Aug 2026,Faith setting,French,40,2,0
+83,Sep 2026,Clinic outreach,French,38,1,1
+84,Jun 2025,Community event,Other West African language,51,1,1
+85,Jun 2026,Faith setting,English,37,3,1
+86,May 2025,Faith setting,French,51,0,1
+87,Jan 2026,Faith setting,French,33,3,1
+88,Mar 2026,Faith setting,English,47,1,0
+89,Nov 2025,Community event,French,34,1,1
+90,Sep 2025,Community event,English,47,2,0
+91,Apr 2025,Community event,Other West African language,23,3,0
+92,Nov 2025,Clinic outreach,Other West African language,24,1,1
+93,Aug 2026,Community event,English,27,2,1
+94,Sep 2026,Community event,French,45,0,0
+95,Oct 2025,Door-to-door,English,39,0,1
+96,Aug 2025,Door-to-door,English,28,3,1
+97,Sep 2025,Door-to-door,French,33,4,1
+98,Oct 2026,Faith setting,French,47,3,0
+99,Sep 2025,Door-to-door,French,44,3,1
+100,Apr 2025,Clinic outreach,English,38,0,1
+101,Sep 2026,Door-to-door,English,36,3,1
+102,Jul 2025,Door-to-door,English,28,1,0
+103,Apr 2026,Door-to-door,Other West African language,56,2,1
+104,Jul 2026,Community event,English,50,3,0
+105,Aug 2025,Door-to-door,English,47,0,1
+106,Sep 2026,Faith setting,Other West African language,43,2,0
+107,May 2026,Door-to-door,English,20,2,1
+108,Jun 2026,Community event,French,35,0,1
+109,May 2025,Clinic outreach,French,35,1,0
+110,Jan 2025,Community event,English,47,2,0
+111,Jan 2026,Clinic outreach,French,35,1,0
+112,May 2026,Faith setting,French,43,3,1
+113,Sep 2026,Faith setting,English,36,2,0
+114,Jul 2026,Community event,French,43,1,0
+115,Nov 2026,Faith setting,English,40,1,0
+116,Apr 2025,Door-to-door,English,36,2,0
+117,May 2026,Clinic outreach,English,18,2,1
+118,May 2026,Community event,Other West African language,56,0,0
+119,Feb 2026,Door-to-door,French,55,1,1
+120,Dec 2026,Door-to-door,Other West African language,70,3,1
+121,Jun 2026,Community event,English,24,0,0
+122,Jan 2025,Community event,French,49,2,1
+123,Nov 2025,Clinic outreach,English,44,0,1
+124,Jul 2026,Door-to-door,English,31,0,1
+125,Dec 2026,Faith setting,French,42,1,1
+126,Jul 2026,Clinic outreach,French,21,2,1
+127,Oct 2026,Door-to-door,English,40,3,1
+128,Apr 2025,Faith setting,English,48,1,0
+129,Dec 2026,Community event,English,56,0,0
+130,Jan 2025,Clinic outreach,English,56,0,1
+131,Jun 2026,Community event,French,44,1,0
+132,Jan 2026,Door-to-door,English,32,2,1
+133,Sep 2026,Clinic outreach,English,35,2,1
+134,Jun 2025,Community event,English,27,2,1
+135,Oct 2025,Community event,English,25,1,0
+136,Jun 2026,Door-to-door,Other West African language,32,3,0
+137,Aug 2026,Community event,French,26,1,0
+138,Aug 2026,Faith setting,French,47,1,1
+139,Jan 2026,Faith setting,English,52,0,0
+140,Apr 2025,Community event,French,43,1,1
+141,Feb 2025,Door-to-door,English,25,2,0
+142,Mar 2025,Door-to-door,Other West African language,32,1,1
+143,Aug 2026,Clinic outreach,English,49,3,1
+144,Sep 2026,Clinic outreach,English,27,4,0
+145,Nov 2026,Community event,English,45,2,1
+146,Jan 2026,Faith setting,Other West African language,44,0,1
+147,Jul 2025,Door-to-door,Other West African language,25,0,1
+148,Jun 2025,Clinic outreach,English,40,1,0
+149,Jun 2026,Faith setting,English,36,2,0
+150,Aug 2026,Clinic outreach,French,53,2,0
+151,Jun 2026,Clinic outreach,Other West African language,38,2,1
+152,Jul 2026,Community event,English,45,0,0
+153,Oct 2025,Community event,French,41,2,1
+154,Nov 2026,Door-to-door,English,24,2,1
+155,May 2025,Faith setting,French,52,1,1
+156,May 2025,Community event,French,32,0,0
+157,May 2026,Community event,English,18,0,0
+158,Oct 2026,Clinic outreach,French,37,3,1
+159,Jun 2025,Door-to-door,Other West African language,34,1,1
+160,Feb 2026,Community event,English,27,1,1
+161,Apr 2025,Clinic outreach,French,33,1,0
+162,Jan 2025,Faith setting,Other West African language,29,0,0
+163,May 2026,Clinic outreach,French,43,2,0
+164,Mar 2025,Clinic outreach,English,41,2,1
+165,Nov 2025,Faith setting,French,62,2,1
+166,May 2025,Community event,Other West African language,43,0,1
+167,Feb 2025,Clinic outreach,French,41,2,1
+168,May 2026,Faith setting,English,31,3,1
+169,Jun 2025,Community event,Other West African language,30,2,0
+170,Feb 2026,Door-to-door,French,42,0,1
+171,Jun 2025,Faith setting,French,27,1,1
+172,Mar 2025,Door-to-door,English,41,4,1
+173,Aug 2026,Door-to-door,French,26,2,0
+174,Aug 2025,Community event,Other West African language,39,2,0
+175,Dec 2026,Community event,English,29,1,0
+176,Oct 2026,Door-to-door,English,40,4,1
+177,Dec 2026,Community event,French,48,2,1
+178,Sep 2026,Community event,English,18,2,0
+179,May 2026,Door-to-door,French,37,0,1
+180,Apr 2026,Community event,French,47,1,0
+181,Oct 2025,Community event,French,50,1,0
+182,Mar 2026,Community event,English,51,0,0
+183,Feb 2025,Door-to-door,English,40,2,0
+184,Jun 2026,Community event,French,24,1,1
+185,Aug 2026,Door-to-door,French,26,2,0
+186,Feb 2025,Faith setting,French,41,2,0
+187,Apr 2026,Community event,English,41,1,0
+188,Dec 2026,Faith setting,English,38,1,0
+189,Dec 2026,Clinic outreach,English,41,0,0
+190,Sep 2026,Community event,Other West African language,47,3,1
+191,Sep 2025,Community event,Other West African language,37,1,0
+192,Dec 2025,Clinic outreach,French,18,2,1
+193,May 2026,Community event,English,30,2,1
+194,Jun 2026,Door-to-door,English,25,2,0
+195,May 2026,Community event,English,31,1,1
+196,Apr 2026,Door-to-door,English,41,0,1
+197,Feb 2026,Faith setting,French,34,3,1
+198,Jun 2026,Clinic outreach,Other West African language,27,3,1
+199,Apr 2025,Community event,French,50,2,1
+200,Nov 2025,Community event,English,39,0,1
+201,Jan 2025,Faith setting,English,38,2,0
+202,Nov 2025,Faith setting,English,18,3,0
+203,Dec 2026,Community event,French,54,2,0
+204,Dec 2026,Community event,French,29,1,0
+205,Oct 2025,Community event,English,41,3,1
+206,Jan 2025,Clinic outreach,English,40,2,1
+207,May 2026,Door-to-door,French,32,1,1
+208,Jul 2025,Clinic outreach,English,18,2,0
+209,Aug 2025,Door-to-door,English,46,1,1
+210,Oct 2026,Door-to-door,English,31,1,0
+211,Jun 2026,Door-to-door,English,34,1,0
+212,Jun 2026,Community event,Other West African language,39,1,1
+213,May 2025,Clinic outreach,English,43,1,1
+214,Jan 2025,Clinic outreach,English,24,3,1
+215,Dec 2025,Clinic outreach,English,36,1,0
+216,Mar 2026,Door-to-door,Other West African language,29,2,1
+217,Jan 2026,Community event,Other West African language,30,1,0
+218,Apr 2025,Faith setting,English,42,2,1
+219,Aug 2025,Door-to-door,French,41,0,0
+220,Aug 2026,Faith setting,English,25,1,1
+221,Jul 2026,Community event,English,41,0,0
+222,Jul 2025,Community event,English,50,0,0
+223,Apr 2025,Door-to-door,French,48,3,1
+224,Aug 2025,Faith setting,French,22,3,1
+225,Jul 2025,Community event,French,32,1,0
+226,Oct 2025,Clinic outreach,French,45,2,1
+227,Feb 2026,Door-to-door,French,33,2,1
+228,Oct 2026,Clinic outreach,English,33,1,1
+229,Oct 2025,Faith setting,English,21,2,1
+230,Oct 2025,Faith setting,English,34,1,0
+231,Jun 2025,Community event,French,20,0,0
+232,Feb 2025,Clinic outreach,English,35,1,1
+233,Aug 2026,Door-to-door,Other West African language,43,2,0
+234,Oct 2025,Faith setting,French,41,1,0
+235,Sep 2025,Clinic outreach,English,49,0,0
+236,May 2025,Door-to-door,English,38,1,0
+237,Dec 2025,Community event,French,44,0,0
+238,Apr 2026,Faith setting,French,44,0,0
+239,Sep 2026,Community event,Other West African language,41,3,0
+240,Jan 2025,Clinic outreach,French,24,2,1
+241,Mar 2025,Clinic outreach,Other West African language,22,2,1
+242,Sep 2025,Faith setting,English,25,0,0
+243,Jul 2026,Community event,French,22,2,0
+244,Aug 2025,Community event,French,35,2,1
+245,Sep 2025,Door-to-door,English,47,3,1
+246,Jun 2026,Community event,English,32,0,0
+247,Dec 2026,Faith setting,English,31,1,0
+248,Mar 2026,Community event,English,34,1,1
+249,Jan 2026,Door-to-door,Other West African language,43,3,0
+250,Jul 2026,Door-to-door,English,29,0,0
+251,Feb 2025,Faith setting,English,43,3,1
+252,Nov 2025,Community event,Other West African language,36,2,0
+253,Jun 2025,Faith setting,English,19,1,0
+254,Sep 2025,Clinic outreach,English,42,2,1
+255,Apr 2025,Door-to-door,English,51,0,1
+256,Nov 2026,Community event,Other West African language,30,1,1
+257,Sep 2026,Clinic outreach,French,36,1,1
+258,Jul 2025,Community event,English,48,0,0
+259,Oct 2026,Community event,English,39,0,0
+260,Oct 2026,Community event,French,55,1,0
+261,Mar 2026,Door-to-door,French,42,1,0
+262,Jun 2026,Faith setting,Other West African language,48,3,1
+263,Apr 2026,Community event,Other West African language,46,0,0
+264,Jun 2025,Door-to-door,English,57,1,0
+265,Feb 2026,Community event,English,18,1,1
+266,Apr 2025,Faith setting,French,18,1,1
+267,Apr 2026,Community event,French,37,3,1
+268,Apr 2025,Door-to-door,Other West African language,28,2,0
+269,Oct 2025,Community event,French,35,3,1
+270,May 2026,Faith setting,English,41,2,0
+271,Jun 2026,Clinic outreach,English,41,2,0
+272,Jun 2026,Community event,French,38,3,1
+273,Jun 2026,Community event,Other West African language,29,1,0
+274,Jun 2026,Community event,French,40,1,0
+275,Oct 2025,Faith setting,English,48,1,0
+276,Jun 2025,Faith setting,English,37,3,1
+277,Jan 2025,Community event,English,48,0,0
+278,Aug 2025,Faith setting,French,43,2,0
+279,May 2025,Clinic outreach,English,36,0,0
+280,Jul 2025,Clinic outreach,Other West African language,33,3,1
+281,Mar 2026,Community event,English,18,2,1
+282,Mar 2026,Community event,French,23,2,0
+283,Mar 2026,Faith setting,French,46,0,0
+284,Nov 2025,Clinic outreach,English,44,3,1
+285,Oct 2025,Clinic outreach,English,44,4,1
+286,Dec 2025,Door-to-door,Other West African language,31,1,1
+287,Mar 2025,Community event,Other West African language,59,1,1
+288,May 2025,Clinic outreach,English,50,1,0
+289,Mar 2025,Community event,English,49,1,0
+290,Feb 2026,Community event,English,32,1,0
+291,Dec 2026,Clinic outreach,French,33,2,1
+292,Feb 2025,Community event,English,24,0,0
+293,Jan 2025,Community event,French,18,1,0
+294,Oct 2026,Faith setting,English,48,0,0
+295,Dec 2025,Community event,Other West African language,33,1,0
+296,Jul 2026,Door-to-door,Other West African language,33,1,1
+297,May 2026,Door-to-door,Other West African language,30,1,0
+298,Dec 2025,Clinic outreach,English,40,2,0
+299,Jun 2026,Faith setting,English,52,2,1
+300,May 2026,Community event,English,38,1,0
+301,Oct 2026,Door-to-door,French,43,1,0
+302,Dec 2026,Door-to-door,English,54,2,0
+303,Aug 2025,Clinic outreach,French,34,1,0
+304,Mar 2025,Community event,French,38,1,1
+305,Jun 2026,Faith setting,English,45,2,0
+306,Aug 2026,Community event,English,37,1,0
+307,Aug 2025,Community event,French,49,2,1
+308,Mar 2025,Clinic outreach,Other West African language,52,2,0
+309,Oct 2026,Community event,English,54,2,0
+310,Mar 2026,Clinic outreach,French,30,2,1
+311,Dec 2026,Door-to-door,French,33,2,1
+312,Sep 2025,Community event,French,44,2,1
+313,Feb 2025,Door-to-door,English,44,2,0
+314,Mar 2026,Community event,Other West African language,26,1,1
+315,Jun 2025,Faith setting,English,62,0,0
+316,Jul 2026,Community event,English,55,0,0
+317,May 2025,Clinic outreach,Other West African language,22,1,1
+318,May 2025,Faith setting,Other West African language,33,3,0
+319,Jun 2026,Door-to-door,English,39,0,0
+320,Mar 2025,Door-to-door,English,41,4,1
+321,Dec 2025,Door-to-door,French,26,2,0
+322,Sep 2025,Faith setting,Other West African language,46,1,0
+323,Oct 2026,Faith setting,English,36,1,1
+324,Dec 2025,Faith setting,English,27,1,0
+325,Mar 2026,Clinic outreach,French,25,4,1
+326,Jan 2025,Door-to-door,English,58,2,0
+327,Nov 2026,Community event,English,43,3,1
+328,Feb 2026,Clinic outreach,French,19,1,1
+329,Oct 2026,Faith setting,English,29,1,0
+330,Aug 2025,Clinic outreach,Other West African language,41,2,0
+331,Dec 2025,Faith setting,French,38,2,1
+332,Jun 2025,Door-to-door,English,45,2,1
+333,Feb 2026,Community event,English,29,3,1
+334,Sep 2025,Clinic outreach,English,24,1,0
+335,Nov 2026,Faith setting,French,19,3,1
+336,Apr 2025,Faith setting,French,48,3,1
+337,Feb 2025,Faith setting,English,42,1,1
+338,Jun 2025,Clinic outreach,English,39,3,1
+339,Feb 2026,Faith setting,English,22,3,1
+340,Jul 2026,Community event,English,33,1,0
+341,Apr 2025,Door-to-door,French,46,0,0
+342,Dec 2025,Door-to-door,English,42,2,1
+343,May 2025,Door-to-door,English,33,1,1
+344,Feb 2025,Faith setting,French,18,1,0
+345,Sep 2025,Faith setting,English,26,1,0
+346,Jan 2026,Community event,English,34,4,1
+347,Jan 2026,Door-to-door,English,45,2,0
+348,Jun 2025,Faith setting,English,42,3,1
+349,Sep 2026,Community event,English,24,2,1
+350,Feb 2025,Faith setting,Other West African language,24,3,0

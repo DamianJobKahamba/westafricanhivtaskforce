@@ -1,0 +1,8 @@
+term,odds_ratio,ci_low,ci_high,p_value
+Outreach setting: Faith setting vs Community event,1.183,0.654,2.143,0.5783
+Outreach setting: Door-to-door vs Community event,1.433,0.787,2.61,0.2392
+Outreach setting: Clinic outreach vs Community event,2.374,1.237,4.554,0.0093
+Language: French vs English,1.771,1.066,2.943,0.0274
+Language: Other West African language vs English,1.045,0.556,1.963,0.8912
+Age (per +1 SD = 10.0 years),0.912,0.728,1.141,0.42
+Follow-up contacts (per +1 SD = 1.1 contacts),1.791,1.414,2.267,0.0
